@@ -1,0 +1,879 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "work sans", sans-serif;
+}
+
+:root {
+    --main-color: #2E4f21;
+    --primary-color: #A0f1bd;
+    --secondary-color: #02f8dc;
+}
+
+/* stylin header container */
+
+header {
+    background-color: var(--primary-color);
+    width: 100vw;
+    height: 100vh;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* navbar styling starts here */
+
+nav {
+    max-width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    /* padding-top: 2rem ; */
+    height: 8rem;
+    align-items: center;
+}
+
+nav .logo a {
+    color: var(--main-color);
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+nav .menu ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    align-items: center;
+}
+
+nav .menu ul li a {
+    text-decoration: none;
+    color: var(--main-color);
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+nav .menu ul li .connect-btn {
+    border: none;
+    padding: .6rem .8rem;
+    background-color: var(--main-color);
+    color: #eee;
+    border-radius: 1rem;
+    font-size: .7em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .7s ease-in-out;
+}
+nav .menu ul li #connect-btn{
+    display: none;
+    border: none;
+    padding: .6rem .8rem;
+    background-color: var(--main-color);
+    color: #eee;
+    border-radius: 1rem;
+    font-size: .7em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .7s ease-in-out;
+}
+
+nav .menu ul li .connect-btn:hover {
+    background-color: #eee;
+    color: var(--main-color);
+}
+
+nav .menu ul li #connect-btn:hover {
+    background-color: #eee;
+    color: var(--main-color);
+}
+    
+/* nav styling ends here */
+
+/* styling intro starts here */
+
+.intro {
+    display: flex;
+    /* flex-direction: row; */
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 4rem;
+    align-items: center;
+    width: 100vw;
+}
+
+.intro .intro-info {
+    width: 63vw;
+    margin-left: .8rem;
+}
+
+.intro .intro-info h1 {
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--main-color);
+    font-weight: 400;
+    padding-bottom: 1rem;
+    letter-spacing: -7px;
+
+}
+
+.intro .intro-info p {
+    color: var(--main-color);
+    padding-bottom: 3rem;
+}
+
+.intro .intro-info .connect-btn {
+    border: none;
+    padding: .6rem .8rem;
+    background-color: var(--main-color);
+    color: #eee;
+    border-radius: 1rem;
+    font-size: .7em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .7s ease-in-out;
+}
+
+.intro .intro-info .connect-btn:hover {
+    background-color: #eee;
+    color: var(--main-color);
+}
+
+.intro .header-img {
+    width: 30vw;
+    /* margin-left: 10rem; */
+}
+
+
+.intro .header-img img {
+    width: 100%;
+    /* max-width: 25rem; */
+    height: auto;
+}
+
+/* end of the header */
+
+/* start of the section */
+
+.services-intro {
+    display: block;
+    text-align: center;
+    width: 60%;
+    margin: 5rem auto;
+}
+
+.services-intro p {
+    color: var(--main-color);
+    padding: 1rem 0;
+    letter-spacing: -1px;
+}
+
+.services-intro h2 {
+    color: var(--main-color);
+    font-size: clamp(2rem, 6vw, 4rem);
+    font-weight: 400;
+    letter-spacing: -4px;
+}
+
+.services-intro .contact-btn {
+    border: none;
+    padding: .6rem .8rem;
+    margin-top: 1rem;
+    background-color: var(--main-color);
+    color: #eee;
+    border-radius: 1rem;
+    font-size: .7em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .7s ease-in-out;
+}
+
+.services-intro .contact-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--main-color);
+}
+
+.service-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-left: 1.5rem;
+}
+
+.service-cards .card {
+    width: 70vw;
+    height: 27rem;
+    background-color: var(--secondary-color);
+    display: flex;
+    gap: 4rem;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 1rem;
+}
+
+.service-cards .card img {
+    width: 23rem;
+    height: 19rem;
+    margin: 2rem;
+}
+
+.service-cards .card .card-description {
+    display: block;
+    margin-right: 5rem;
+}
+
+.service-cards .card .card-description h3 {
+    color: var(--main-color);
+    font-size: clamp(.8rem, 4vw, 2.5rem);
+    font-weight: 400;
+    letter-spacing: -2px;
+    width: 20rem;
+    margin-bottom: 3rem;
+}
+
+.service-cards .card .card-description p {
+    color: var(--main-color);
+    font-size: 1rem;
+    width: 28rem;
+    margin-bottom: 4rem;
+}
+
+.service-cards .card .card-description .card-btn button {
+    border: none;
+    background-color: #FFF;
+    color: var(--main-color);
+    padding: .7rem .8rem;
+    border-radius: 8px;
+    font-size: .7rem;
+    cursor: pointer;
+    transition: all 2s ease-in-out;
+}
+
+.service-cards .card .card-description .card-btn button:hover {
+    background-color: var(--primary-color);
+}
+
+.service-cards .two {
+    position: relative;
+    left: 26%;
+}
+
+.service-cards .two h3 {
+    color: var(--main-color);
+    font-size: clamp(.8rem, 4vw, 2.6rem);
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin-bottom: 3rem;
+}
+
+.service-cards .two p {
+    color: var(--main-color);
+    font-size: 1rem;
+    margin-bottom: 4rem;
+}
+
+.service-cards .two .card-btn button {
+    border: none;
+    background-color: #FFF;
+    color: var(--main-color);
+    padding: .7rem .8rem;
+    border-radius: 8px;
+    font-size: .7rem;
+    cursor: pointer;
+    transition: all 2s ease-in-out;
+}
+
+.service-cards .two .card-btn button:hover {
+    background-color: var(--primary-color);
+}
+
+/* end of styling the serice section */
+
+/* styling the review section */
+
+.review {
+    margin: 0 auto;
+    width: 80vw;
+}
+
+.review-header {
+    margin-top: 6rem;
+}
+
+.review-header h2 {
+    text-align: center;
+    color: var(--main-color);
+    font-size: clamp(4rem, 5vh, 3.7rem);
+    font-weight: 400;
+    letter-spacing: -2px;
+    
+}
+
+.review-contents {
+    margin-top: 6rem;
+    display: flex;
+    gap: 2rem;
+}
+
+.review-contents .review-cards {
+    display: block;
+}
+
+.review-contents .review-cards .review-card {
+    padding: 1rem 1rem;
+    width: 21rem;
+    height: 8rem;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    color: var(--main-color);
+}
+
+.review-contents .review-cards .review-card:hover {
+    background-color: var(--main-color);
+    color: #FFF;
+    border-radius: 6px;
+}
+
+.review-contents .review-cards .review-card .review-border {
+    border-bottom: 1px solid var(--main-color);
+    margin-bottom: 1rem;
+}
+
+.review-contents .review-cards .review-card h4{
+    padding-bottom: 1rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+
+.review-contents .border-line {
+    border: 1px solid var(--main-color);
+    height: 25rem;
+}
+
+.review-contents .review-summary h3{
+    color: var(--main-color);
+    font-weight: 400;
+    font-size: clamp(.7rem, 5vh, 1.9rem);
+    letter-spacing: -2px;
+}
+.review-contents .review-summary .review-profile{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    align-items: center;
+}
+
+.review-contents .review-summary .review-profile P{
+    color: var(--main-color)
+}
+
+.review-contents .review-summary img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 12px;
+}
+/* review ends here */
+
+/* about stars here */
+
+
+.about{
+    margin-top: 4rem;
+}
+
+.about img{
+    width: 100%;
+    height: auto;
+}
+
+.about .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100vw;
+    margin-top: 3rem;
+}
+
+.about .about-content h2{
+    width: 48%;
+    color: var(--main-color);
+    font-size: 4rem;
+    font-weight: 350;
+    letter-spacing: -3.5px;
+    margin-left: 1.5rem;
+
+}
+
+.about .about-content p{
+    color: var(--main-color);
+    width: 48%;
+    margin-right: 1.5rem;
+}
+
+.about .about-services {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 8rem;
+    margin-left: 1.5rem;
+}
+
+.about .about-services .service-items .service-item img{
+    width: 2rem;
+    margin-top: .8rem;
+    margin-bottom: 2rem;
+}
+
+.about .about-services .service-items .service-item h3 {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+.about .about-services .service-items .service-item p{
+    margin-bottom: 2rem;
+} 
+
+.about .about-services .border-lines {
+    border: 1px solid var(--main-color);
+    height: 20rem;
+}
+.about-businesses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 10rem;
+    max-width: 1450px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ .about-businesses .about-business {
+    background-color: var(--main-color);
+    border-radius: 15px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 25rem;
+    padding: 0 3.7rem;
+}
+
+
+.about-businesses .about-business h2 {
+    font-size: 2.4rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    letter-spacing: -1px;
+}
+
+.about-businesses .about-business p {
+    margin-bottom: 1.8rem;
+}
+  
+.about-businesses .about-business .learn-btn {
+    width: 6rem;
+    padding: .7rem 0;
+    border-radius: 2rem;
+    font-size: .7rem;
+    color: var(--main-color);
+    cursor: pointer;
+    transition: all is ease-in-out;
+    border: none;
+}
+
+.about-businesses .about-business .learn-btn:hover {
+   background-color: var(--primary-color);
+}
+
+.about-businesses img{
+    height: 25rem;
+    border-radius: 15px;
+} 
+/* about section ends here */
+
+/* stylng the contact section */
+
+.contact {
+    height: 85vh;
+    background-color: #EEE;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 3rem;
+}
+.contact .contact-summary{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.contact .contact-summary h2{
+    color: var(--main-color);
+    font-size: clamp(2.3rem, 5vw, 3.9rem);
+    font-weight: 400;
+    letter-spacing: -1px;
+    margin-bottom: 2rem;
+}
+
+.contact .contact-summary #contact-btn{
+    border: none;
+    padding: 1.5rem 2rem;
+    background-color: var(--main-color);
+    color: #FFF;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: all 1s ease-in-out;
+}
+.contact .contact-summary #contact-btn:hover{
+    background-color: var(--primary-color);
+    color: var(--main-color);
+}
+/* end of the contact section */
+
+/* styling the footer section */
+
+footer{
+    height: 50vh;
+    background-color: var(--main-color);
+    color: #FFF;
+}
+.footer-content{
+    display: grid;
+    margin-left: 2rem;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 9rem 9rem;
+}
+
+.footer-content .logo {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 2rem;
+}
+
+.footer-content .footer-links ul {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    align-items: center;
+}
+
+.footer-content .footer-links ul li{
+    list-style: none;
+}
+
+.footer-content .footer-links a{
+    text-decoration: none;
+    color: #FFF;
+    font-size: .7rem;
+}
+
+.footer-content .footer-links .learn-btn{
+    padding: .7rem .8rem;
+    border-radius: 2rem;
+    font-size: .7rem;
+    font-weight: 500;
+    color: var(--main-color);
+    border: none;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+.footer-content .footer-links .learn-btn:hover{
+    background-color: var(--primary-color);
+}
+
+
+.footer-content .footer-remarks{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-content .footer-remarks small{
+    font-size: .7rem;
+    position: absolute;
+    bottom: 0;
+}
+
+
+.footer-content .footer-remarks .bold{
+    font-weight: 500;
+    position: absolute;
+    bottom: 10%;
+}
+
+
+.footer-content .copyright {
+    position: relative;
+}
+
+.footer-content .copyright small{
+    font-size: .7rem;
+    position: absolute;
+    bottom: 0;
+}
+
+@media(max-width: 578px) {
+    header{
+        height: 48rem;
+    }
+
+    nav{
+        height: 5rem;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .nav .menu ul li .connect-btn{
+        display: none;
+    }
+
+    .nav .menu ul li #connect-btn{
+        display: block;
+    }
+
+    nav .logo a{
+        font-size: .8rem;
+        font-weight: 500;
+    }
+
+    .intro{
+        display: flex;
+        flex-direction: column-reverse;
+        width: 600px;
+    }
+
+    .intro .header-img{
+        width: 100%;
+        max-width: 20rem;
+        height: 20rem;
+        margin-right: 14rem;
+    }
+
+    .intro .intro-info {
+        width: 100%;
+        max-width: 21rem;
+        margin-right: 14rem;
+        margin-top: 2rem                    ;
+    }
+
+    .intro .intro-info h1{
+        letter-spacing: -2px;
+        margin-right: 5px;
+    }
+    main {
+        background-color: #fffcfcb0;
+    }
+
+    .services-intro {
+        margin: 0;
+        padding: 3rem 0;
+        width: 92%;
+    }
+
+    .services-intro h2{
+        letter-spacing: -2px;
+    }
+
+    .service-cards{
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        margin: 1rem;
+    }
+
+    .service-cards .card {
+        width: 100%;
+        max-width: 21rem;
+        min-height: 40rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .service-cards .card img {
+        width: 20rem;
+        height: 13rem;
+    }
+
+    .service-cards .card .card-description {
+        display: block;
+        width: 100%;
+        margin-left: 6.2rem;
+    }
+
+    .service-cards .card .card-description h3{
+        width: 100%;
+        letter-spacing: -1px;
+    }
+
+    .service-cards .card .card-description p{
+        width: 100%;
+        font-size: .9rem;
+    }
+
+    .service-cards .two {
+        width: 100%;
+        position: relative;
+        left: 0;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .service-cards .two h3{
+        width: 23rem;
+    }
+
+    .service-cards .two p {
+        width: 19rem;
+        font-size: .9rem;
+    }
+
+    .review{
+        max-width: 80%;
+        height: 42rem;
+        background-color: #FFF;
+    }
+
+    .review-header h2{
+        padding: 1.5rem;
+    }
+
+    .review-contents {
+        margin-top: 1rem;
+        display: flex;
+        gap: 9px;
+    }
+    .review-contents .review-cards .review-card {
+        width: 1px;
+        padding: 0 1.5rem 0 1rem;
+    }
+
+    .review-contents .review-cards .review-card small{
+        font-size: .7rem;
+    }
+
+    .review-contents .review-cards .review-card:hover {
+        background-color: var(--main-color);
+        color: #FFF;
+        border-radius: 8px;
+        width: 10rem;
+        height: 6rem;
+    }
+
+    .review-contents .review-cards .review-card h4{
+        font-size: .6rem;
+        font-weight: 600;
+    }
+
+    .review-contents .border-line {
+        border: none;
+        height: 1px;
+    }
+
+    .review-contents .review-cards .review-card .review-border {
+        border-bottom: 1px solid var(--main-color);
+        margin-bottom: 1rem;
+        width: 4rem;
+    }
+
+    .review-contents .review-summary {
+        position: relative;
+        bottom: 8rem;
+        padding: 10px;
+    }
+
+    .about .about-content h2 {
+        width: 80%;
+        font-size: 2rem;
+        letter-spacing: -2px;
+    }
+    .about .about-contents p{
+        width: 100%;
+        margin-top: 1.2rem;
+        margin-bottom: 1.5rem;
+        letter-spacing: -1px;
+        padding-bottom: 2rem;
+    }
+
+    .about .about-services {
+        display: flex;
+        flex-direction: column;
+        margin: 1rem 1rem;
+    }
+
+    .about .about-services .border-line {
+        display: none;
+    }
+
+    .about .about-services #border-line{
+        display: block;
+    }
+
+    .about-businesses{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        width: 97%;
+    }
+
+    .about-businesses img {
+        max-width: 20rem;
+        height: 18rem;
+    }
+
+    .about-businesses .about-business {
+        width: 100%;
+        max-width: 20rem;
+        height: 30rem;
+        letter-spacing: 0;
+    }
+
+    .contact {
+        padding: 0 1.5rem;
+        height: 70vh;
+    }
+
+    .contact .contact-summary{
+        width: 100%;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content .logo {
+        font-size: 1.7rem;
+        letter-spacing: -1px;
+    }
+
+    .footer-content .footer-links ul {
+        margin-top: 0;
+        justify-content: space-between;
+    }
+
+    
+    .footer-content .footer-links .learn-btn{
+        margin-right: 1rem;
+    }
+
+    .footer-content .footer-remarks{
+        display: block;
+        position: relative;
+    }
+    
+    .footer-content .footer-remarks small{
+        font-size: 11px;
+    }
+
+    .footer-content .footer-remarks .bold {
+        padding-bottom: 1.8rem;
+    }
+
+    .footer-content .copyright{
+        margin-top: 4.5rem;
+    }
+
+
+}
+
